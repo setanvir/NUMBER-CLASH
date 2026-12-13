@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+number_clash.db
+.env
+.env.*
+!.env.example
+.vercel/
+.DS_Store
+models/runtime/
